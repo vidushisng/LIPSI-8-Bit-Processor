@@ -2,7 +2,7 @@
 
 > **School of Electrical and Computer Sciences**  
 > Indian Institute of Technology, Bhubaneswar  
-> **Author:** Vidushi Singh (25EC01053) , P.Venkata Lakshmi Deepthi (25EC01029)  
+> **Submitted by:** Vidushi Singh (25EC01053) , P.Venkata Lakshmi Deepthi (25EC01029)  
 > **Supervisor:** Dr. Srinivas Boppu  
 > **Branch:** ECE
 
