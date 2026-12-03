@@ -1,0 +1,16 @@
+// Only for reading purpose. The program is already in the memory file lipsi_mem.v, so we do not need to keep it in another file unless we want to have a separate reference for the program code.
+
+// ---- Program 2: add two numbers from the switches (SW0-3 + SW4-7) ----
+            mem[0]  = 8'hF0;                    // io
+            mem[1]  = 8'h80;                    // st r0
+            mem[2]  = 8'hC4; mem[3]  = 8'h0F;   // andi 0x0F
+            mem[4]  = 8'h81;                    // st r1
+            mem[5]  = 8'h70;                    // ld r0
+            mem[6]  = 8'hC4; mem[7]  = 8'hF0;   // andi 0xF0
+            mem[8]  = 8'hE1;                    // shr
+            mem[9]  = 8'hE1;                    // shr
+            mem[10] = 8'hE1;                    // shr
+            mem[11] = 8'hE1;                    // shr
+            mem[12] = 8'h01;                    // add r1
+            mem[13] = 8'hF0;                    // io
+            mem[14] = 8'hD0; mem[15] = 8'h01;   // br 1 (loop)
