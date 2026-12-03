@@ -24,7 +24,7 @@ seven-segment display as output.
 
 ## Repository structure
 ```
-LIPSI/
+LIPSI-8-Bit-Processor/
 ├── README.md
 ├── Processor core/            cpu_core.v, lipsi_mem.v
 ├── Top module/                lipsi_top.v (processor only), basys3_top.v (board top)
@@ -79,7 +79,6 @@ clock divider, a reset synchronizer and the display driver, and is used on the b
 | Cycle counts | ALU 2, `st` 1, `stind` 2, `ldind` 3 | Same |
 | Testing | Chisel tester, software simulator, co-simulation, assembler | Verilog self-checking testbench. Programs were assembled by hand, with no assembler or software simulator |
 | Board features | One input port and one output port | Clock divider, switches, LEDs and a decimal seven-segment display |
-| Resource numbers | 162 LEs, 1 block RAM, 136 MHz (core under 100 LEs) | See Results. Not directly comparable (different FPGA) |
 
 ## Simulation (Vivado)
 1. Add the `.v` files from `Processor core`, `Top module` (only `lipsi_top.v`) as design sources and
@@ -134,7 +133,7 @@ shows which program is running. Both screenshots show only the first 1000 ns.
 
 | Part | Function |
 |---|---|
-| `W19` | reset (hold for about half a second) |
+| `W19 push button` | reset (hold for about half a second) |
 | SW0-SW3 / SW4-SW7 | first / second number (add program) |
 | LEDs LD0-LD7 | `op` in binary |
 | Seven-segment display | `op` in decimal (0-255), leading zeros blanked |
